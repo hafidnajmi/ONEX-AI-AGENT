@@ -1,0 +1,53 @@
+---
+// Header.astro
+---
+<header>
+	<div class="header-container">
+		<a href="#home" class="logo">
+			<img src="/assets/images/logoonex.png" alt="Dummy Website Logo" />
+			<div class="logo-text">
+				<h1>Dummy Website</h1>
+				<p>AI & Digital Transformation</p>
+			</div>
+		</a>
+
+		<!-- Mobile Menu Button -->
+		<button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<line x1="3" y1="12" x2="21" y2="12"></line>
+				<line x1="3" y1="6" x2="21" y2="6"></line>
+				<line x1="3" y1="18" x2="21" y2="18"></line>
+			</svg>
+		</button>
+
+		<nav>
+			<ul>
+				<li><a href="#home" class="nav-link active">Home</a></li>
+				<li><a href="#about" class="nav-link">About</a></li>
+				<li><a href="#services" class="nav-link">Services</a></li>
+				<li><a href="#contact" class="nav-link">Contact</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<script>
+	// Mobile Menu Toggle logic
+	document.addEventListener('DOMContentLoaded', () => {
+		const mobileBtn = document.querySelector('.mobile-menu-btn');
+		const navUl = document.querySelector('nav ul');
+		
+		if (mobileBtn && navUl) {
+			mobileBtn.addEventListener('click', () => {
+				navUl.classList.toggle('active');
+			});
+			
+			// Close mobile menu when a link is clicked
+			navUl.querySelectorAll('a').forEach(link => {
+				link.addEventListener('click', () => {
+					navUl.classList.remove('active');
+				});
+			});
+		}
+	});
+</script>

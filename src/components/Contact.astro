@@ -1,0 +1,100 @@
+---
+// Contact.astro
+---
+<section class="section contact" id="contact">
+	<div class="container">
+		<div class="contact-wrapper">
+			<div class="contact-info">
+				<h3 class="section-title">Get In Touch</h3>
+				<p class="section-subtitle">
+					Ready to transform your business? Reach out to our expert consultants today.
+				</p>
+				<div class="info-item">
+					<div class="icon-box"><i class="bi bi-geo-alt-fill"></i></div>
+					<div>
+						<h4>Office Address</h4>
+						<p>Jababeka Education Park<br />Jawa Barat, 17550, Indonesia</p>
+					</div>
+				</div>
+				<div class="info-item">
+					<div class="icon-box"><i class="bi bi-envelope-fill"></i></div>
+					<div>
+						<h4>Email Us</h4>
+						<p><a href="mailto:group1@onexconsultant.ai">group1@onexconsultant.ai</a></p>
+					</div>
+				</div>
+				<div class="info-item">
+					<div class="icon-box"><i class="bi bi-telephone-fill"></i></div>
+					<div>
+						<h4>Call Us</h4>
+						<p><a href="tel:+6233334567">+62 3333-4567</a></p>
+					</div>
+				</div>
+			</div>
+
+			<div class="form-card">
+				<form id="contactForm">
+					<div class="form-group">
+						<label for="fullName" class="form-label required">Your Full Name</label>
+						<input
+							type="text"
+							id="fullName"
+							class="form-input"
+							placeholder="e.g. John Kaza"
+							required
+							minlength="2"
+							maxlength="100"
+						/>
+					</div>
+					<div class="form-group">
+						<label for="email" class="form-label required">Your Email Address</label>
+						<input
+							type="email"
+							id="email"
+							class="form-input"
+							placeholder="name@company.com"
+							required
+						/>
+					</div>
+					<div class="form-group">
+						<label for="phone" class="form-label">Phone Number (Optional)</label>
+						<input
+							type="tel"
+							id="phone"
+							class="form-input"
+							placeholder="+62 3333-4567"
+						/>
+					</div>
+					<div class="form-group">
+						<label for="service" class="form-label required"
+							>What are you interested in?</label
+						>
+						<select id="service" class="form-select" required>
+							<option value="" disabled selected>Select a service...</option>
+							<option value="data-ai">Data & AI / Analytics</option>
+							<option value="strategy">Strategy Consulting</option>
+							<option value="hybrid-cloud">Hybrid Cloud Consulting</option>
+							<option value="cybersecurity">Cybersecurity & Risk</option>
+							<option value="sap">SAP Consulting</option>
+							<option value="tech-it">Technology / IT Consulting</option>
+							<option value="finance">Financial Services Consulting</option>
+							<option value="bpo">Business Process Outsourcing</option>
+							<option value="other">Other Inquiry</option>
+						</select>
+					</div>
+					<div class="form-group">
+						<label for="message" class="form-label required">Message</label>
+						<textarea
+							id="message"
+							class="form-textarea"
+							rows="5"
+							placeholder="Tell us about your project or challenge..."
+							required
+							minlength="10"></textarea>
+					</div>
+					<button type="submit" class="btn btn-primary btn-full">Send Message</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</section>
